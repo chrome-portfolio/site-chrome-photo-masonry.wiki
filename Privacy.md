@@ -2,12 +2,18 @@
 
 图流 is chrome extension. We care about your privacy as much as you do. We don't share your data with anyone. All user data usages are listed below.
 
-### AUTH(Login and registration)
+### What information do you collect?
 
-Log in and we'd like to get your email address for later and better notification. Of course, this is not required.
+Log in and we'd like to get your username, password, email address for later and better service. Of course, this is not required.
 The password used for login will be encrypted and saved in unspecified form
 
-We do not collect any other data from the user
+### How do you use the information?
+
+Only login and know whois
+
+### What information do you share?
+
+We do not collect any other data from the user, and share none
 
 ### On Disclaimer
 
